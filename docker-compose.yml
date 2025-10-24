@@ -27,7 +27,7 @@ services:
       MYSQL_DATABASE: lake
       MYSQL_USER: merico
       MYSQL_PASSWORD: merico
-      TZ: UTC
+      TZ: Europe/Stockholm
     command: --character-set-server=utf8mb4
       --collation-server=utf8mb4_bin
       --skip-log-bin
@@ -45,7 +45,7 @@ services:
       MYSQL_DATABASE: lake
       MYSQL_USER: merico
       MYSQL_PASSWORD: merico
-      TZ: UTC
+      TZ: Europe/Stockholm
     restart: always
     depends_on:
       - mysql
@@ -61,7 +61,7 @@ services:
       - ./.env
     environment:
       LOGGING_DIR: /app/logs
-      TZ: UTC
+      TZ: Europe/Stockholm
     depends_on:
       - mysql
 
@@ -74,7 +74,7 @@ services:
     environment:
       DEVLAKE_ENDPOINT: devlake:8080
       GRAFANA_ENDPOINT: grafana:3000
-      TZ: UTC
+      TZ: Europe/Stockholm
       #ADMIN_USER: devlake
       #ADMIN_PASS: merico
     depends_on:
